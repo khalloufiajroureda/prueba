@@ -42,7 +42,7 @@ public class MiAplicacion {
             // 🔸 2. Leer todos los usuarios
             System.out.println("📄 Todos los usuarios:");
             // Obtenemos la lista completa de usuarios desde la base de datos
-            List<Usuario> usuarios = usuarioRepository.findAll();
+            List<Usuario> usuarios = UsuarioRepository.findAll();
             // Recorremos e imprimimos cada usuario
             for (Usuario u : usuarios) {
                 System.out.println(u);
@@ -50,7 +50,7 @@ public class MiAplicacion {
 
             // 🔸 3. Buscar un usuario por ID
             // Buscamos a Ana por su ID. Si no se encuentra, devuelve null
-            Usuario encontrado = usuarioRepository.findById(ana.getId()).orElse(null);
+            Usuario encontrado = UsuarioRepository.findById(ana.getId()).orElse(null);
             System.out.println("🔍 Usuario con ID " + ana.getId() + ": " + encontrado);
 
             // 🔸 4. Actualizar usuario
@@ -69,7 +69,7 @@ public class MiAplicacion {
             // 🔸 6. Resultado final
             System.out.println("📦 Usuarios finales en la base de datos:");
             // Leemos e imprimimos los usuarios restantes
-            List<Usuario> usuariosFinales = usuarioRepository.findAll();
+            List<Usuario> usuariosFinales = UsuarioRepository.findAll();
             for (Usuario u : usuariosFinales) {
                 System.out.println(u);
             }
